@@ -1,0 +1,62 @@
+.paper-hl {
+  border-radius: 3px;
+  padding: 0.05em 0.16em;
+  box-decoration-break: clone;
+  -webkit-box-decoration-break: clone;
+}
+
+.paper-hl-yellow {
+  background: rgba(255, 250, 173, 0.55);
+}
+
+.paper-hl-grey {
+  background: rgba(230, 230, 230, 0.65);
+}
+
+.paper-hl-blue {
+  background: rgba(184, 214, 255, 0.55);
+}
+
+.paper-hl-orange {
+  background: rgba(255, 209, 158, 0.55);
+}
+
+.paper-hl-purple {
+  background: rgba(220, 194, 255, 0.55);
+}
+
+.paper-hl-red {
+  background: rgba(255, 179, 179, 0.55);
+}
+
+.paper-hl-hidden-syntax {
+  display: none !important;
+}
+
+.paper-hl-rendered-widget {
+  white-space: normal;
+}
+
+.paper-hl-debug-syntax {
+  color: #d10000 !important;
+  background: rgba(255, 0, 0, 0.16) !important;
+  outline: 1px solid rgba(255, 0, 0, 0.85) !important;
+  border-radius: 2px;
+}
+
+.paper-hl-debug-syntax-active {
+  color: #006b2f !important;
+  background: rgba(0, 180, 80, 0.18) !important;
+  outline: 1px solid rgba(0, 140, 64, 0.9) !important;
+  border-radius: 2px;
+}
+
+.paper-hl-debug-opening-marker {
+  text-decoration: underline 2px #0057ff !important;
+  text-underline-offset: 3px;
+}
+
+.paper-hl-debug-token-line {
+  border-left: 3px solid #9b00ff !important;
+  padding-left: 4px !important;
+}

@@ -1,0 +1,29 @@
+{
+  "name": "obsidian-paper-highlights",
+  "version": "0.1.0",
+  "description": "Obsidian plugin for compact paper-review highlight syntax.",
+  "main": "main.js",
+  "scripts": {
+    "build": "tsc -noEmit -skipLibCheck && node esbuild.config.mjs production",
+    "dev": "node esbuild.config.mjs",
+    "test:convert": "python3 tools/html_to_highlight_syntax.py --self-test",
+    "check:release": "python3 tools/check_release.py"
+  },
+  "keywords": [
+    "obsidian",
+    "paper-review",
+    "highlight",
+    "markdown"
+  ],
+  "author": "Myoung Hoon Ha",
+  "license": "MIT",
+  "devDependencies": {
+    "@codemirror/state": "6.5.0",
+    "@codemirror/view": "6.38.6",
+    "@types/node": "^20.11.30",
+    "builtin-modules": "^3.3.0",
+    "esbuild": "^0.28.0",
+    "obsidian": "^1.5.12",
+    "typescript": "^5.4.2"
+  }
+}

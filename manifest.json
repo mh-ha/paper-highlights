@@ -1,0 +1,11 @@
+{
+  "id": "paper-highlights",
+  "name": "Paper Highlights",
+  "version": "0.1.0",
+  "minAppVersion": "1.5.0",
+  "description": "Render compact paper-review highlight syntax such as {!blue important phrase} in Reading view and Live Preview.",
+  "author": "Myoung Hoon Ha",
+  "authorUrl": "",
+  "fundingUrl": "",
+  "isDesktopOnly": false
+}
